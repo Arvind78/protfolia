@@ -1,0 +1,29 @@
+/* [project]/node_modules/.pnpm/@fontsource+syne@5.3.0/node_modules/@fontsource/syne/800.css [app-client] (css) */
+@font-face {
+  font-family: Syne;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url("../media/syne-greek-800-normal.333-i8_oc6n94.woff2") format("woff2"), url("../media/syne-greek-800-normal.3otz911warkvr.woff") format("woff");
+  unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF;
+}
+
+@font-face {
+  font-family: Syne;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url("../media/syne-latin-ext-800-normal.19c75savjcs8o.woff2") format("woff2"), url("../media/syne-latin-ext-800-normal.1ihd2kiyiub95.woff") format("woff");
+  unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: Syne;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url("../media/syne-latin-800-normal.1omd3wkpkvxvd.woff2") format("woff2"), url("../media/syne-latin-800-normal.2cw9cpqqyvnza.woff") format("woff");
+  unicode-range: U+??, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/*# sourceMappingURL=1aca_%40fontsource_syne_800_css_1igg3k2-ikub5._.single.css.map*/

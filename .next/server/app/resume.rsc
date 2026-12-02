@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"static/chunks/636-27bc6ee799f4ffac.js"
+3:"static/chunks/481-d8a4a549e55e7ce7.js"
+4:"static/chunks/471-ecf0fbaa1a761ce5.js"
+5:"static/chunks/273-c593390195b938b3.js"
+6:"static/chunks/app/layout-60e85d02bb1f9ff9.js"
+7:I[1136,["636","$2","481","$3","471","$4","273","$5","177","$6"],"ThemeProvider"]
+8:"AmbientSpotlight"
+9:I[8720,["636","$2","481","$3","471","$4","273","$5","177","$6"],"$8"]
+a:I[6278,["636","$2","481","$3","471","$4","273","$5","177","$6"],"ScrollProgress"]
+b:I[8759,["636","$2","481","$3","471","$4","273","$5","177","$6"],"CustomCursor"]
+c:I[3747,["636","$2","481","$3","471","$4","273","$5","177","$6"],"CommandPalette"]
+d:I[7184,["636","$2","481","$3","471","$4","273","$5","177","$6"],"Navbar"]
+e:I[2349,[],""]
+f:I[7560,[],""]
+10:I[3043,["636","$2","481","$3","471","$4","273","$5","177","$6"],"FloatingDock"]
+11:I[5429,["636","$2","481","$3","471","$4","273","$5","177","$6"],"Footer"]
+15:I[6363,[],"ClientPageRoot"]
+16:"static/chunks/app/resume/page-aa22e3ef78c94ed5.js"
+17:I[9447,["636","$2","273","$5","736","$16"],"default"]
+1a:I[5187,[],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[5187,[],"$1d"]
+20:"MetadataBoundary"
+21:I[5187,[],"$20"]
+23:I[2642,[],"default",1]
+:HL["/_next/static/css/fb84c94f17237a7b.css","style"]
+:HL["/_next/static/css/a98f417668049986.css","style"]
+13:X
+14:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L15",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],null,["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"resume","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$13"},"c":"$Q14"}]]
+0:{"P":null,"c":["","resume"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/fb84c94f17237a7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/a98f417668049986.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('arvind-theme');if(t==='light'){document.documentElement.classList.remove('dark');document.documentElement.classList.add('light');}else{document.documentElement.classList.remove('light');document.documentElement.classList.add('dark');}}catch(e){}})();"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Arvind Varma\",\"jobTitle\":\"Full-Stack Engineer / GenAI Engineer\",\"email\":\"mailto:av894883@gmail.com\",\"url\":\"https://arvindvarma.dev\",\"sameAs\":[\"https://github.com/arvind78\",\"https://www.linkedin.com/in/arvind-varma-884a7423a/\"],\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Rajapur, Chitrakoot\",\"addressRegion\":\"Uttar Pradesh\",\"addressCountry\":\"IN\"}}"}}]]}],["$","body",null,{"className":"min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)] antialiased","children":["$","$L7",null,{"children":[["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lf",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L10",null,{}],["$","$L11",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$23",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7lODo6cegNjAVMOyq5aWp"}
+13:C
+18:{}
+19:"$14:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0b0a","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#f4f2ec","media":"(prefers-color-scheme: light)"}]]
+24:I[5610,[],"IconMark"]
+1c:null
+22:[["$","title","0",{"children":"Arvind Varma — Full-Stack Engineer & GenAI Engineer"}],["$","meta","1",{"name":"description","content":"Portfolio of Arvind Varma — Full-Stack Engineer, GenAI Engineer, and Software Product Builder specializing in React, Next.js, Node.js, Go, Python/FastAPI, RAG pipelines, and cloud infrastructure."}],["$","link","2",{"rel":"author","href":"https://github.com/arvind78"}],["$","meta","3",{"name":"author","content":"Arvind Varma"}],["$","meta","4",{"name":"keywords","content":"Arvind Varma,Full-Stack Engineer,GenAI Engineer,Next.js,React Native,Go,Node.js,FastAPI,LangChain,RAG,PhilBlocks,Playrz"}],["$","meta","5",{"name":"creator","content":"Arvind Varma"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"property":"og:title","content":"Arvind Varma — Full-Stack Engineer & GenAI Engineer"}],["$","meta","8",{"property":"og:description","content":"I engineer modern web applications, intelligent AI systems and scalable digital experiences — from architecture to production."}],["$","meta","9",{"property":"og:url","content":"https://arvindvarma.dev"}],["$","meta","10",{"property":"og:site_name","content":"Arvind Varma Portfolio"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Arvind Varma — Full-Stack Engineer & GenAI Engineer"}],["$","meta","15",{"name":"twitter:description","content":"Full-Stack & GenAI Engineer building production web, mobile, and RAG systems."}],["$","link","16",{"rel":"icon","href":"/favicon.svg"}],["$","$L24","17",{}]]
