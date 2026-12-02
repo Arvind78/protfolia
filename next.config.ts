@@ -1,10 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export", // यह स्टैटिक HTML फाइलें बनाएगा
+  output: "export",
   images: {
-    unoptimized: true, // Static export के लिए यह 'true' होना ज़रूरी है
-    qualities:,
+    unoptimized: true,
+    
+    qualities: [75, 95],
   },
   experimental: {
     cpus: 1,
