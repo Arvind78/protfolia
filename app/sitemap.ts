@@ -1,8 +1,10 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://arvindvarma.dev";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://arvind-protfolia-site.onrender.com";
   const now = new Date();
 
   const projectRoutes: MetadataRoute.Sitemap = projects.map((project) => ({
